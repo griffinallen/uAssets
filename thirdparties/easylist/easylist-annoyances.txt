@@ -1465,11 +1465,14 @@ dashboard.razorpay.com#@##credential_picker_container
 ! *** easylist:fanboy-addon/fanboy_annoyance_specific_block.txt ***
 ||answers.sg^$domain=mustsharenews.com
 ||api.qwant.com/*/homepage/trends?
+||browserling.com/js/sale.js
+||catbox.moe/*/pic.js
 ||civilbeat.org/wp-content/themes/becivil/widgets/slp-widgets/donate.html
 ||cm.usatoday.com^
 ||cp.thetab.com^
 ||designtaxi.com/css/remodal.css
 ||embed.typeform.com^$domain=theregister.com
+||equalexchange.coop/apps/theme-core/p/api/check-ip
 ||feedback.wwe.com/survey/
 ||firesticktricks.com/wp-content/plugins/popup-builder/
 ||freedownloadmanager.org/ajax/on_exit_v2.php
@@ -1627,6 +1630,7 @@ protrumpnews.com##.affiliate-disclaimer
 worldhistory.org##.ahe-ad
 screamingfrog.co.uk##.animate-fly
 soundcloud.com##.announcement
+acode.app##.announcement-banner
 tutsplus.com##.announcement-bar
 deeditor.com##.ant-alert
 careerkarma.com##.ant-modal-root
@@ -1971,6 +1975,8 @@ scroll.in###supportStrap
 the74million.org###support_box
 pewresearch.org###survey-2-ease-of-understanding
 hackster.io###surveyJS
+record-eagle.com###ta_background
+record-eagle.com###ta_invisible
 washingtonmonthly.com###text-11
 conservativedailynews.com###text-html-widget-8
 ghacks.net###the-day-in-history
@@ -2013,7 +2019,6 @@ meduza.io##.Layout-module-banner
 laist.com##.MembershipModule
 wbez.org##.PagePromoModuleC
 gamedeveloper.com##.ProgramHeader
-kcur.org##.PromoD
 wgbh.org##.PromoS
 sacurrent.com##.PromoTopBar
 thekitchn.com##.PromotionalRibbon
@@ -2042,6 +2047,9 @@ modrinth.com,twitchquotes.com##.ad-parent
 saturdayeveningpost.com##.ad-sponsored-inline
 thejakartapost.com##.ad-v-box
 carnewschina.com##.ad__custom_html_datatracker_article_top
+tools.tracemyip.org##.addA.ad_header_cls_top_a
+tools.tracemyip.org##.addB.ad_header_cls_middle_a
+tools.tracemyip.org##.addC.ad_header_cls_bottom_a
 thenewhumanitarian.org##.addendum
 whowhatwhy.org##.ads
 scrippsnews.com##.ads-container
@@ -2430,6 +2438,7 @@ mozilla.org##.mzp-c-sticky-promo
 odysee.com##.nag--helpful
 failedarchitecture.com##.nav-cta
 opendemocracy.net##.navigation__donate
+abcnews.com##.navigation__stream
 netzpolitik.org##.netzpolitik-cta
 currentaffairs.org##.newest-issue
 carwow.co.uk##.news-article__buy_sell_wow
@@ -2469,6 +2478,7 @@ wttw.com##.popup_background
 wttw.com##.popup_wrapper
 flaticon.com##.premium-autop
 wowhead.com##.premium-promo-row
+audubon.org##.progress-alert-bar
 hackster.io##.project_count_banner__container__TLBbH
 foxnews.com,infoq.com,threadreaderapp.com##.promo
 processengineering.co.uk##.promo--small
@@ -2710,6 +2720,10 @@ w3schools.com##.ws-hide-on-logged-in
 aptnnews.ca##.your-story
 youtube.com##.ytd-statement-banner-renderer
 snakebitefoundation.org,southernwoodenboatsailing.com,worthrises.org##.yui-popup-container-node
+ecohustler.com##.zine-cta
+ecohustler.com##.zine-grid-cta
+ecohustler.com##.zine-mid-article-cta
+ecohustler.com##.zine-post-article-cta
 picsart.com##[class^="hintWrapper"]
 picsart.com##[class^="pa-monetization"]
 discussions.apple.com##[data-action="welcome-toast"]
@@ -2744,6 +2758,7 @@ peoplefor.org##[title="Popup"]
 psypost.org##[width="300"]
 votes.decisiondeskhq.com##a[aria-label="Upgrade to DDHQ Pro"]
 xhaccess.com,xhamster.com,xhamster.desi##a[class*="promoMessageBanner-"]
+rona.ca##a[class^="ColumnContentTiledImage_Link_"][href^="https://www.rona.ca/en/financing-loan-credit-card-programs/affirm-program?"]
 tech-camp.in##a[data-gtm-tcb="TCB_CLICK_scrollbanner_default_exp_income"]
 tech-camp.in##a[data-gtm-tcb^="TCB_CLICK_buntyubanner_"]
 runguides.com##app-list-your-run
@@ -2863,7 +2878,7 @@ thepress.co.nz##.article-navigation-buttons
 thespinoff.co.nz##.article-peep
 1news.co.nz##.articleSuggestStories
 denvergazette.com,fauquier.com,galvnews.com,herald-zeitung.com,lmtribune.com,nashvillescene.com##.asset-paging
-berkshireeagle.com,bgdailynews.com,bozemandailychronicle.com,bramptonguardian.com,captimes.com,chronicle-tribune.com,citizentribune.com,clintonherald.com,couriernews.com,crossroadstoday.com,csindy.com,dailycal.org,dailygazette.com,dailyitem.com,dentonrc.com,denvergazette.com,gazette.com,gmtoday.com,guelphmercury.com,herald-dispatch.com,hjnews.com,homenewshere.com,insidenova.com,insideottawavalley.com,insightnews.com,jhnewsandguide.com,kentuckytoday.com,keysnews.com,khq.com,kilgorenewsherald.com,kmaland.com,kmzu.com,komu.com,ktbs.com,kulr8.com,ladowntownnews.com,lufkindailynews.com,mdjonline.com,montanarightnow.com,mtdemocrat.com,nashvillescene.com,nbcrightnow.com,news-gazette.com,newsmirror.net,niagarafallsreview.ca,niagarathisweek.com,northcentralpa.com,oswegocountynewsnow.com,ottumwacourier.com,phillytrib.com,postandcourier.com,pulaskicountyweekly.com,reformer.com,romesentinel.com,sfexaminer.com,sfweekly.com,sharonherald.com,starlocalmedia.com,swiowanewssource.com,thecanadianpressnews.ca,thecentersquare.com,themountaineer.com,thenewsenterprise.com,thepeterboroughexaminer.com,therecord.com,thespec.com,thesuburban.com,thetimestribune.com,times-herald.com,unionleader.com,wdel.com,wdrb.com,wellandtribune.ca,wfmz.com,winnipegsun.com,wvgazettemail.com,wvnews.com,wyomingnewsnow.tv,youralaskalink.com##.asset-paging-container
+berkshireeagle.com,bgdailynews.com,bozemandailychronicle.com,bramptonguardian.com,captimes.com,chronicle-tribune.com,citizentribune.com,clintonherald.com,couriernews.com,crossroadstoday.com,csindy.com,dailycal.org,dailygazette.com,dailyitem.com,dentonrc.com,denvergazette.com,gazette.com,gmtoday.com,guelphmercury.com,herald-dispatch.com,hjnews.com,homenewshere.com,insidenova.com,insideottawavalley.com,insightnews.com,jhnewsandguide.com,kentuckytoday.com,keysnews.com,khq.com,kilgorenewsherald.com,kmaland.com,kmzu.com,komu.com,ktbs.com,kulr8.com,ladowntownnews.com,lufkindailynews.com,mdjonline.com,montanarightnow.com,mtdemocrat.com,nashvillescene.com,nbcrightnow.com,news-gazette.com,newsmirror.net,niagarafallsreview.ca,niagarathisweek.com,northcentralpa.com,oswegocountynewsnow.com,ottumwacourier.com,phillytrib.com,postandcourier.com,pulaskicountyweekly.com,record-eagle.com,reformer.com,romesentinel.com,sfexaminer.com,sfweekly.com,sharonherald.com,starlocalmedia.com,swiowanewssource.com,thecanadianpressnews.ca,thecentersquare.com,themountaineer.com,thenewsenterprise.com,thepeterboroughexaminer.com,therecord.com,thespec.com,thesuburban.com,thetimestribune.com,times-herald.com,unionleader.com,wdel.com,wdrb.com,wellandtribune.ca,wfmz.com,winnipegsun.com,wvgazettemail.com,wvnews.com,wyomingnewsnow.tv,youralaskalink.com##.asset-paging-container
 emergingrisks.co.uk##.avia-post-nav
 dailyvoice.com##.b-scroll-to-next-article
 wltreport.com##.bb-fixed-pagination
@@ -3042,7 +3057,7 @@ stoneberry.com###backTo
 bigislandnow.com,cen.acs.org,emaya.es,med.stanford.edu,mmoga.co.uk,mmoga.com,mmoga.de,mmoga.es,mmoga.fr,mmoga.se,toplegal.it,tsc.ca,vov.vn###backToTop
 cdw.com###backToTopWrapper
 medicinenet.com###backTop
-andreazottola.com.ar,astm.it,circuitbasics.com,codam.nl,foodstuffsa.co.za,hardwarezone.com.sg,holidayswithkids.com.au,koningsverfenbehang.nl,milwaukeeindependent.com,panoramapolitico.co,presseverteiler.de,thegrio.com,vgleaks.com###back_to_top
+andreazottola.com.ar,astm.it,brownfieldagnews.com,circuitbasics.com,codam.nl,foodstuffsa.co.za,hardwarezone.com.sg,holidayswithkids.com.au,koningsverfenbehang.nl,milwaukeeindependent.com,panoramapolitico.co,presseverteiler.de,thegrio.com,vgleaks.com###back_to_top
 investigativepost.org###backtoTop
 crazysales.com.au###backtop
 adl.org,coreight.com,cosedicasa.com,dialogverlag.de,emmaus-reisen.de,gamepro.de,gamestar.de,icef.com,lleida.com,news.ki.se,philstar.com,soundonsound.com,wattedoen.be###backtotop
@@ -3673,7 +3688,7 @@ accuradio.com##.ReactModal__Overlay--after-open.ReactModal__Overlay
 ! Mouse out nags
 10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,cbs8.com,firstcoastnews.com,fox2now.com,fox61.com,kare11.com,kens5.com,khou.com,king5.com,ksdk.com,newscentermaine.com,timesofindia.indiatimes.com,wbir.com,wcnc.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwltv.com,wzzm13.com##+js(aeld, /^(mouseout|mouseleave)$/)
 ! mouseout causes issues with hover-video
-alibaba.com,aliexpress.com,aliexpress.us,dhgate.com,temu.com,x.com##+js(aeld, mouseleave)
+alibaba.com,aliexpress.com,aliexpress.us,dhgate.com,temu.com##+js(aeld, mouseleave)
 ! rumble.com nag
 rumble.com##+js(set-cookie, premium_popup, 1)
 ! americanaffairsjournal.org
@@ -4294,6 +4309,7 @@ milliyet.com.tr##.sticky
 ! *** easylist:fanboy-addon/fanboy_annoyance_allowlist.txt ***
 @@||alp440.activehosted.com/f/embed.php$script,domain=openpeople.university
 @@||bibblio.org^*/bib-related-content.min.js$script,domain=hindawi.com
+@@||cdn.506.io/eg/script.js$script,domain=kotobukiya-us.com
 @@||cdn.wisepops.com/shared/wisepops/$script,domain=bluecinema.ch
 @@||content-thumbnail.cxpublic.com^$image,domain=hochi.news
 @@||csm.cxpublic.com/Shueisha.js$domain=wpb.shueisha.co.jp

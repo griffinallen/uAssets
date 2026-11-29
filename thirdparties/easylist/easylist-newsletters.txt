@@ -1154,7 +1154,6 @@
 ##.subscription-form-container
 ##.subscription-newsletter-button
 ##.subscription-popup-overlay
-##.subscription-promo
 ##.subscription-toaster
 ##.subscription-unit
 ##.subscription_popup__wrapper
@@ -1352,7 +1351,7 @@
 ||app.viralsweep.com^$domain=insidethemagic.net
 ||arsenalinsider.com/subscribe/
 ||artdaily.cc/subscribe.html
-||beehiiv.com^$domain=marktechpost.com|washingtonexaminer.com
+||beehiiv.com^$domain=9to5google.com|9to5mac.com|9to5toys.com|dronedj.com|electrek.co|marktechpost.com|searchengineland.com|spaceexplored.com|washingtonexaminer.com
 ||chan.sankakucomplex.com/javascripts/sp/s-new.js
 ||chemistwarehouse.com.au/edm_collector.html
 ||chimpstatic.com/mcjs-connected/$script,domain=stilldrinking.org
@@ -1382,6 +1381,7 @@
 ||piano.io^$domain=artnews.com|bbc.com|bbcgoodfood.com|billboard.com|brusselstimes.com|connexionfrance.com|deadline.com|hollywoodreporter.com|nationalobserver.com|npr.org|outsideonline.com|prospectmagazine.co.uk|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|stuff.co.nz|telegraph.co.uk|the42.ie|thedailybeast.com|thelogic.co|thenation.com|variety.com|wwd.com
 ||researchnews.cc/subscribe.html
 ||respawnfirst.kit.com^$domain=respawnfirst.com
+||sawubona.everlytic.net/public/forms/$subdocument
 ||scmp.com/misc/inkstone_sub_widget/
 ||sibforms.com/serve/$domain=maidenhead-advertiser.co.uk|sloughexpress.co.uk
 ||smartbrief.com/TheForecast?$subdocument
@@ -1955,6 +1955,7 @@ startrek.com##.Article_newsletterPromo__YXJkV
 fatherly.com,mic.com,romper.com##.BMP
 jpl.nasa.gov##.BlockNewsletterSignup
 axial.acs.org##.Button_button__dSklw
+london.edu##.C270_CtaContainer_cta-container__content___JdA6
 cnbc.com##.CNBCFooter-info
 kcrw.com##.CTAnewsletter
 declassifieduk.org,retailwire.com,wlrn.org##.Campaign
@@ -2029,9 +2030,8 @@ benjamingroff.com##.OPF__embedded-form
 laist.com##.Page-footer-content-above
 brighteon.com##.PopUpNewsletter
 thekitchn.com##.Post__emailSignup
-thedailybeast.com##.ProductCalloutNewsletterModule
 wgbh.org##.PromoCard
-keranews.org,kpbs.org,publicradiotulsa.org##.PromoD
+kcur.org,keranews.org,kpbs.org,publicradiotulsa.org,statenews.org##.PromoD
 kpbs.org##.PromoNewsletter
 bigissue.com##.ReactModal__Overlay
 meduza.io##.Section-module-isBrief_subscription
@@ -2201,6 +2201,7 @@ knowyourmeme.com##.beehiiv-newsletter-signup-container
 moneysavingmom.com##.before-content
 buzzfeednews.com##.bfp-newsletter-signup
 thriftytraveler.com##.bg-\[url\(\'\.\.\/images\/newsletter-bg\.jpg\'\)\]
+thedailybeast.com##.bg-\[var\(--components-nl-signup-color-article-surface\)\]
 theblock.co##.bg-black\/90.z-\[9999\].inset-0.fixed
 newsbreak.com##.bg-blue-link
 freedomnews.tv##.bg-fntv-gray\/50
@@ -3124,6 +3125,7 @@ jewishnews.co.uk##.new-nl-popup
 allmusic.com##.new-release-newsletter-promo-tile
 techwalla.com##.newletter-signup-wrapper
 khaleejtimes.com##.newletter-widget-wrapper
+antithesis.com##.news
 science.org##.news-article-content-aside__webinar-alerts
 rmg.co.uk##.news-flash__row
 healthyceleb.com##.news-form
@@ -3156,6 +3158,7 @@ chalkbeat.org,votebeat.org##.newsletter-breaker-wrapper
 slashfilm.com##.newsletter-btn
 dailydot.com,folhape.com.br##.newsletter-button
 commondreams.org##.newsletter-button-top
+nebraskapublicmedia.org##.newsletter-callout__container
 independent.co.uk,the-independent.com,theblock.co##.newsletter-component
 chalkbeat.org,votebeat.org##.newsletter-composer
 bobvila.com,futurism.com##.newsletter-container
@@ -3246,7 +3249,7 @@ monstersandcritics.com##.newsletter-surround
 sltrib.com##.newsletter-test-a
 idropnews.com,semiengineering.com##.newsletter-title
 maginative.com##.newsletter-toast
-gmanetwork.com##.newsletter-widget-container
+beloitdailynews.com,gmanetwork.com,thegazette.com##.newsletter-widget-container
 eatthis.com##.newsletter-window
 zenger.news##.newsletter-world-watch
 forward.com,gadgets-africa.com,ijnet.org,jam-news.net,webmd.com,whoopsee.it##.newsletter-wrapper
@@ -3328,6 +3331,7 @@ missionlocal.org##.np-campaign--newsletter--mid-post
 audubon.org##.np-search-form-widget
 thepeoplesvoice.tv##.np_signup_container
 theglossarymagazine.com##.ns-buttons
+ai-tldr.dev##.ns-sub
 nowtoronto.com##.nt-sidebar-newsletter
 advisor.ca##.nua-newsletter
 the-ken.com##.nudge-band-container
@@ -3383,6 +3387,8 @@ pcguide.com##.pcg-newsletter
 paydaythegame.com##.pdtgfooternewsletter
 hbr.org##.persistent-banner
 bonappetit.com##.persistent-bottom
+albertleatribune.com##.pg-article-body-email-capture
+albertleatribune.com##.pg-email-capture
 washingtontimes.com##.piano-fixed-footer-two
 olivemagazine.com##.piano-inline-template__content
 mathrubhumi.com##.piano-newsletter-article
@@ -3536,6 +3542,8 @@ startupfortune.com##.sf-newsletter
 webmd.com##.sf-nls-wrapper
 delacortereview.org,floridianpress.com,marktechpost.com,mediaplaynews.com,reasonstobecheerful.world,thefullpint.com##.sgpb-popup-dialog-main-div-wrapper
 asianjournal.com,delacortereview.org,floridianpress.com,marktechpost.com,mediaplaynews.com,prescouter.com,reasonstobecheerful.world,thefullpint.com##.sgpb-popup-overlay
+shattered.io##.sh-bar
+shattered.io##.sh-nl
 airdriecityview.com,cochraneeagle.ca,lakelandtoday.ca,rmoutlook.com,stalbertgazette.com,thealbertan.com,timescolonist.com,westernwheel.ca##.share-mailing
 jvns.ca##.sharing
 sciencehistory.org##.shi-subscribe
@@ -3570,6 +3578,7 @@ online-tech-tips.com##.sidebar-signup-form
 techerati.com##.sidebar-signup-form-container
 thesaturdaypaper.com.au##.sidebar-sticky--briefing
 coincodex.com,halfbakedharvest.com##.sidebar-subscribe
+greynoise.io##.sidebar-subscribe-box
 fortune.com##.sidebarPlea
 evinfocus.com,pbs.org,readtangle.com,wheresyoured.at##.sidebar__subscribe
 therecord.media##.sidebar__widget--newsletter
@@ -3712,7 +3721,7 @@ bolavip.com##.subs-block
 unherd.com##.subs-modal
 holyrood.com##.subs-popup
 live-adexchanger.pantheonsite.io##.subsciption
-advocate.com,artisancanvas.com,businessairnews.com,thesuburbansoapbox.com##.subscribe
+advocate.com,artisancanvas.com,businessairnews.com,the-ai-beat.com,thesuburbansoapbox.com##.subscribe
 3dprint.com##.subscribe--sidebar
 bookforum.com##.subscribe-ad__corner
 countynewscenter.com,vallejosun.com##.subscribe-area
@@ -3873,7 +3882,7 @@ digitimes.com##.tp-banner
 hbr.org,heraldscotland.com,nationalpost.com,scotsman.com,vancouversun.com##.tp-container-inner
 tp-link.com##.tp-follow-container
 independent.co.uk,nationalobserver.com##.tp-modal
-theblast.com##.tpd-newsletter-card
+justjared.com,theblast.com##.tpd-newsletter-card
 tweaktown.com##.tt-daily-inline
 tweaktown.com##.tt-rail-daily
 crypto-news-flash.com##.tve-leads-shortcode
@@ -3931,6 +3940,7 @@ theenergymix.com##.weekender-green
 theenergymix.com##.weekender-white
 theconsensus.dev##.weekly-cta
 health.harvard.edu##.welcome-popup
+whispersinthecorridors.in##.wh-share-box
 dictionary.com##.widget
 a16z.com##.widget--subscribe
 hpcwire.com##.widget-2
@@ -4123,6 +4133,7 @@ houseofsaud.com##[style*="margin:2em 0;background:#0f0f14;border:1px solid rgba(
 middleeasteye.net##[style^="display: flex; align-items: center; justify-content: center;"]
 takimag.com##[style^="width: 100vw; height: 100vh; background-image: linear-gradient"]
 foxsports.com.au##[title="Newsletter"]
+dansinker.com##[x-data="newsletter"]
 factcheck.org##a[href*="/subscribe/"]
 quantamagazine.org##a[href="#newsletter"]
 time.com##a[href^="https://cloud.newsletters.time.com/signup?"]
@@ -4132,6 +4143,7 @@ refinery29.com##aside
 cfe.dev##aside.sticky.top-\[114px\].mt-12
 decisiondeskhq.com##astro-island[component-url*="/_astro/Newsletter."]
 cars.com##cars-newsletter-signup
+dansinker.com#?#.bg-orange-200:has-text(I write about)
 blockworks.co##div > .p-10.gap-4
 nature.com##div.c-site-messages
 bustle.com##div.lqj:last-child
@@ -4180,6 +4192,7 @@ christianpost.com##section[class^="inline-newsletter"]
 regain.us##section[data-testid="newsletter-section"]
 theguardian.com#?#[data-spacefinder-role="inline"]:has-text(Sign up)
 pedestrian.tv##ticker-subscription
+whispersinthecorridors.in#?#div.wh-widget:has-text(Stay informed)
 ! specific
 polygon.com,theverge.com##.duet--cta--newsletter
 ! theprovince.com/winnipegsun.com/canoe.com/o.canada.com/financialpost.com/nationalpost.com
@@ -4516,7 +4529,7 @@ browardpalmbeach.com,dallasobserver.com,miaminewtimes.com,phoenixnewtimes.com,we
 !! #mc-embedded-subscribe-form
 dagelijksestandaard.nl,egyptianstreets.com,evonomics.com,gimmesomeoven.com,investordaily.com.au,macrumors.com,reductress.com,reliefweb.int,slantmagazine.com,theawesomer.com,wweek.com###mc-embedded-subscribe-form
 !! #mc_embed_signup
-agenziaimpress.it,aheadofthyme.com,alreporter.com,americanmilitarynews.com,appleinsider.com,austindailyherald.com,benwajdi.com,biznews.com,bowenislandundercurrent.com,californiasunday.com,capitolhillseattle.com,caribjournal.com,chinafile.com,cinainitalia.com,circuitdigest.com,cjr.org,convertingcolors.com,cordcuttersnews.com,cppstories.com,culturemap.com,current.org,dailycal.org,dailyfreepress.com,dailytimes.com.pk,davidemaggio.it,delta-optimist.com,demokraatti.fi,denvergazette.com,dreadcentral.com,dv.is,ebar.com,echofm.online,eletric-vehicles.com,engineering.columbia.edu,euromaidanpress.com,firstpost.com,francescocosta.net,funcheap.com,gamereactor.dk,gamereactor.es,gamereactor.eu,gamereactor.fi,gamereactor.fr,gamereactor.no,gamereactor.se,grapevine.is,idropnews.com,iihs.org,ilfarosulmondo.it,ilprimatonazionale.it,indiaclimatedialogue.net,informagiovani-italia.com,iowapublicradio.org,jweekly.com,kliknijwzdrowie.pl,kyivpost.com,lacapital.com.ar,lapatilla.com,lascimmiapensa.com,lasillarota.com,leoweekly.com,magnoliastatelive.com,majorgeeks.com,mediaweek.com.au,meteonetwork.it,metrotime.be,mg.co.za,midhudsonnews.com,moked.it,money.it,news.virginmediao2.co.uk,newsshooter.com,newzimbabwe.com,nextbigfuture.com,nhpr.org,nsnews.com,ny1.com,onorient.com,pallacanestrotrieste.it,pcgamesn.com,pharmacyscanner.it,planetware.com,playstationbit.com,politifact.com,portlandmercury.com,prescouter.com,publinews.gt,punchng.com,redandblack.com,richmond-news.com,russia-insider.com,scoop.co.nz,sfpublicpress.org,sociologicalscience.com,techzilla.it,thedrinknation.com,thegrayzone.com,theloadout.com,thespacereview.com,thestandnews.com,thestar.com.my,thestranger.com,thethaiger.com,thinkpol.ca,ticotimes.net,today.it,trancentral.tv,tvsvizzera.it,union-bulletin.com,vvox.it,wayfm.com,winedharma.com,worldhistory.org,wpr.org,wusf.org###mc_embed_signup
+agenziaimpress.it,aheadofthyme.com,alreporter.com,americanmilitarynews.com,appleinsider.com,austindailyherald.com,benwajdi.com,biznews.com,bowenislandundercurrent.com,californiasunday.com,capitolhillseattle.com,caribjournal.com,chinafile.com,cinainitalia.com,circuitdigest.com,cjr.org,convertingcolors.com,cordcuttersnews.com,cppstories.com,culturemap.com,current.org,dailycal.org,dailyfreepress.com,dailytimes.com.pk,davidemaggio.it,delta-optimist.com,demokraatti.fi,denvergazette.com,dreadcentral.com,dv.is,ebar.com,echofm.online,eletric-vehicles.com,engineering.columbia.edu,euromaidanpress.com,firstpost.com,francescocosta.net,funcheap.com,gamereactor.dk,gamereactor.es,gamereactor.eu,gamereactor.fi,gamereactor.fr,gamereactor.no,gamereactor.se,grapevine.is,idropnews.com,iihs.org,ilfarosulmondo.it,ilprimatonazionale.it,indiaclimatedialogue.net,informagiovani-italia.com,iowapublicradio.org,jweekly.com,kliknijwzdrowie.pl,kosu.org,kyivpost.com,lacapital.com.ar,lapatilla.com,lascimmiapensa.com,lasillarota.com,leoweekly.com,magnoliastatelive.com,majorgeeks.com,mediaweek.com.au,meteonetwork.it,metrotime.be,mg.co.za,midhudsonnews.com,moked.it,money.it,news.virginmediao2.co.uk,newsshooter.com,newzimbabwe.com,nextbigfuture.com,nhpr.org,nsnews.com,ny1.com,onorient.com,pallacanestrotrieste.it,pcgamesn.com,pharmacyscanner.it,planetware.com,playstationbit.com,politifact.com,portlandmercury.com,prescouter.com,publinews.gt,punchng.com,redandblack.com,richmond-news.com,russia-insider.com,scoop.co.nz,sfpublicpress.org,sociologicalscience.com,techzilla.it,thedrinknation.com,thegrayzone.com,theloadout.com,thespacereview.com,thestandnews.com,thestar.com.my,thestranger.com,thethaiger.com,thinkpol.ca,ticotimes.net,today.it,trancentral.tv,tvsvizzera.it,union-bulletin.com,vvox.it,wayfm.com,winedharma.com,worldhistory.org,wpr.org,wusf.org###mc_embed_signup
 !! .mc_embed_signup
 arabnews.com,castanet.net,onmeda.de,tribalfootball.com##.mc_embed_signup
 !! .newsletter
@@ -4524,7 +4537,7 @@ arabnews.com,castanet.net,onmeda.de,tribalfootball.com##.mc_embed_signup
 !! #newsletter
 7digital.com,aawsat.com,acento.com.do,acpm.fr,actu-juridique.fr,alligator-sunglasses.com,atalanta.it,bloomberg.com,boldsky.com,codefresh.io,cshl.edu,dailymaverick.co.za,download3k.com,drivespark.com,envol-vert.org,filmibeat.com,food.com,fundatiacaleavictoriei.ro,gainkit.com,gizbot.com,heraldextra.com,hispantv.com,hsrail.org,icliniq.com,iclnoticias.com.br,ilfattoalimentare.it,iol.pt,katholisch.de,lacnews24.it,langenscheidt.com,largus.fr,lintellettualedissidente.it,mattinonline.ch,misya.info,modern-banking.at,modern-banking.de,monitorimmobiliare.it,nativeplanet.com,ohmyrockness.com,oneindia.com,opendemocracy.net,pdfcoffee.com,penny-arcade.com,quantamagazine.org,radiospeaker.it,raileurope.com,rivistastudio.com,royalsociety.org,salemnews.net,scottishrugby.org,silhouettedonna.it,soldioggi.it,sscnapoli.it,telesurtv.net,termometropolitico.it,terranuova.it,thetruthaboutcars.com,tnpetroleo.com.br,transportandenergy.com,trueriders.it,valgardena.it,vidaextra.com,wdcb.org###newsletter
 !! .newsletter-block
-cointribune.com,elcaribe.com.do,feinschmecker.de,friendsjournal.org,la-croix.com,momentarecovery.com,romesentinel.com,slate.fr,starlocalmedia.com,thedial.world##.newsletter-block
+cointribune.com,elcaribe.com.do,feinschmecker.de,friendsjournal.org,la-croix.com,momentarecovery.com,romesentinel.com,slate.fr,starlocalmedia.com,thedial.world,wfyi.org##.newsletter-block
 !! .featherlight
 fashionrepublicmagazine.com##.featherlight
 !! .newsletter-form
