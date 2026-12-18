@@ -636,7 +636,7 @@ player.pl##div.adsbygoogle.prebid.adocean.ado.ad.ads.advert.banner.reklama.linkS
 @@||tvn.hit.gemius.pl^$xhr,domain=player.pl
 ! https://github.com/uBlockOrigin/uAssets/issues/30802
 player.pl##+js(json-prune-xhr-response, movie.advertising, , propsToMatch, /playlist?)
-player.pl##+js(trusted-json-edit-xhr-response, .mandatoryAdvertising=false, /player/configuration)
+player.pl##+js(trusted-json-edit-xhr-response, .mandatoryAdvertising=false, propsToMatch, /player/configuration)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/870
 ! https://www.reddit.com/r/uBlockOrigin/comments/hbxqip/sxyprnnet_video_ads/
@@ -2275,7 +2275,7 @@ cuevana.is##+js(nowoif)
 ! https://www.reddit.com/r/uBlockOrigin/comments/1lecyxr/adblock_detected_site_leeapkcom/
 ! https://www.reddit.com/r/uBlockOrigin/comments/1oku4of/leeapkcom/
 leeapk.com##+js(acs, document.querySelectorAll, localStorage)
-leeapk.com##+js(rmnt, script, /adblock|abd/i)
+leeapk.com##+js(rmnt, script, /adblock|abd|bait|openPopup/i)
 ! https://github.com/uBlockOrigin/uAssets/issues/32427
 leeapk.com##+js(aeld, click, window.open)
 leeapk.com##+js(aeld, scroll, start)
@@ -2424,7 +2424,8 @@ sextb.*>>##+js(nostif, ast)
 sextb.*>>##+js(trusted-set, premium, json:1)
 sextb.*>>##+js(nowoif)
 sextb.*>>##+js(trusted-override-element-method, HTMLAnchorElement.prototype.click, a[href][target="_blank"])
-sextb.net##.right:has(script)
+sextb.cc,sextb.net##.right:has(script)
+arabshentai.com##+js(rmnt, script, wpsp_ad_blocker)
 ||sextb.net/js/brs.js$script
 ||sextb.*/js/popup.js
 /assets/jquery/*.js?type=adult^$script,1p
@@ -2440,6 +2441,17 @@ f4scdn.com##+js(nowoif, _blank)
 ! https://www.reddit.com/r/uBlockOrigin/comments/1ogmw3q/sextbnet_nsfw_forces_you_to_disable_ubo/
 sextb.*#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 sextb.*##+js(trusted-replace-argument, HTMLHtmlElement.prototype.hasAttribute, 0, json:"lang", condition, data-adfree)
+@@||sextb.net^$ghide
+@@||sextb.cc^$ghide
+sextb.cc,sextb.net##+js(no-fetch-if, mode:no-cors)
+sextb.cc,sextb.net##+js(aeld, load, adLoaded)
+sextb.cc,sextb.net##+js(aeld, error, adsbygoogle)
+f4splay.vip,f4jav.xyz##+js(nowoif, _blank)
+roshy.tv##+js(rmnt, script, initPopunder)
+||xyz/api/spots/*$frame,3p,redirect=noop.html,domain=sextb.cc|sextb.net
+||4jis50fg.xyz^$3p,frame,redirect=noop.html
+f4jav.xyz,f4splay.vip##.f4s-pause-ad
+||4jis50fg.xyz^
 ! https://github.com/uBlockOrigin/uAssets/issues/33542
 audinifer.com,vibuxer.com##+js(rmnt, script, window.open)
 audinifer.com,vibuxer.com##body > div[style*="2147483647"]
@@ -3156,7 +3168,7 @@ manhwaclub.net##.adult-content.censored .main-col .c-page__content:style(opacity
 fc2stream.tv,mycloudz.cc##+js(acs, document.createElement, window.open)
 veronica.uk,mycloudz.cc##div[style^="position:fixed;inset:0;z-index:2147483647;background:black;opacity:"]
 mycloudz.cc##+js(acs, $, window.open)
-mycloudz.cc##+js(nowoif)
+javhd.today,mycloudz.cc##+js(nowoif)
 ||mycloudz.cc/assets/jquery/ev1.js
 
 ! https://www.reddit.com/r/uBlockOrigin/comments/1nxgnqd/adblock_detection_popup_on_wwwthehealthsitecom/
@@ -3263,6 +3275,8 @@ sizecharts.net##+js(rmnt, #text, adinserter)
 @@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$domain=ted.com
 
 ! https://github.com/uBlockOrigin/uAssets/issues/27915
+talksport.com##+js(set, appState.features.enableAdBlockerDetection, false)
+talksport.com##.customiser-only-ads
 talksport.com##+js(rmnt, script, AD_URL)
 
 ! https://github.com/easylist/easylist/issues/22569
@@ -3509,7 +3523,7 @@ streamed.pk,streamed.st,streami.su##a[href^="https://duel.com/"] img
 streamed.pk,streamed.st,streami.su##a[href^="https://duel.com/"]:has(img) + button.ring-offset-background
 
 ! https://github.com/uBlockOrigin/uAssets/issues/31054
-flacdownloader.com##+js(rmnt, script, AdBlockChecker)
+flacdownloader.com##+js(rmnt, script, .offsetHeight)
 flacdownloader.com##+js(nowoif, _blank)
 flacdownloader.com##.promo-banner
 

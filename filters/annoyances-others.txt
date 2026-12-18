@@ -2127,8 +2127,8 @@ antena1.live,canale-tv.net,rd-s.live,rdslive.net,tvonline24.net,weeb.tv##+js(ael
 ! https://github.com/uBlockOrigin/uAssets/pull/35231
 ! https://github.com/uBlockOrigin/uAssets/pull/35234
 ! https://github.com/uBlockOrigin/uAssets/pull/35363
-bhoomtv.*,porntv.us,rustv.fun,xxxtv.us##+js(ra, oncontextmenu|onkeydown|onselectstart, body, complete)
-bhoomtv.*,porntv.us,xxxtv.us##+js(rmnt, script, contextmenu)
+porntv.us,rustv.fun,xxxtv.us##+js(ra, oncontextmenu|onkeydown|onselectstart, body, complete)
+porntv.us,xxxtv.us##+js(rmnt, script, contextmenu)
 
 ! https://github.com/uBlockOrigin/uAssets/pull/35309
 tvnoov.com##+js(set, HTMLDivElement.prototype.oncontextmenu, trueFunc)
@@ -2145,10 +2145,26 @@ televizia.org,webcamromania.ro##+js(aeld, contextmenu, preventDefault)
 canale-tv.net,tvron.*##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
 
 ! https://github.com/uBlockOrigin/uAssets/pull/35365
-iplayerhls.com,morencius.com,hanerix.com,vibuxer.com,audinifer.com##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
+iplayerhls.com,morencius.com,hanerix.com,vibuxer.com,audinifer.com,minochinos.com,callistanise.com,bysefujedu.com##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35509
+buzau.net##+js(aeld, contextmenu)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35508
+newslive.com,livenewschat.eu##+js(aeld, contextmenu, preventDefault)
 
 ! https://github.com/uBlockOrigin/uAssets/pull/35460
 kwik.cx##+js(aeld, contextmenu, preventDefault)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35738
+bhoomtv.*##+js(nosiif, debugger)
+bhoomtv.*##+js(aeld, contextmenu, preventDefault)
+bhoomtv.*##+js(aeld, keydown, preventDefault)
+bhoomtv.*##body[oncontextmenu="return false;"]:remove-attr(oncontextmenu)
+bhoomtv.*###playerContainer[oncontextmenu="return false;"]:remove-attr(oncontextmenu)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35825
+digi24.ro##+js(set, HTMLDivElement.prototype.oncontextmenu, noopFunc)
 
 ! ================================================ END: Anti copy, right-click, devtools, text select etc. ==========================================================================
 
@@ -2338,6 +2354,9 @@ adult-tv-channels.click##+js(set-session-storage-item, adp-closed, 1)
 ! https://github.com/uBlockOrigin/uAssets/issues/30967
 neoseeker.com##+js(nostif, whetherdo)
 neoseeker.com##+js(rmnt, script, raptiveAdblockDetected)
+
+! https://moviekhhd.biz/watch?id=10229
+abyssplayer.com##.vjs-adblock-note
 
 ! ================================================== END: Anti-adblock ==================================================================================
 
@@ -3886,8 +3905,7 @@ gamebanana.com##+js(aopr, adBlockDetected)
 gamebanana.com##+js(nostif, vSiteRefresher)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/10888#issuecomment-1523943368
-www.reddit.com##[data-xpromo-view-san="xpromo|view|blocking_xpromo_nsfw_blocking"]:remove()
-www.reddit.com##div[id*="_xpromo_nsfw_blocking_"]
+www.reddit.com##div[id^="configured-xpromo-"]:remove()
 www.reddit.com###blocking-modal, body > div[style="position: fixed; inset: 0px; backdrop-filter: blur(4px);"], #nsfw-qr-dialog
 ! https://github.com/uBlockOrigin/uAssets/issues/21810#issuecomment-2782270465
 www.reddit.com##body[style*="overflow"]:style(overflow: auto !important;)
@@ -8000,11 +8018,6 @@ t3.chat##+js(nostif, .abort();, 1000)
 ! https://github.com/uBlockOrigin/uAssets/issues/34096
 parsatv.com##+js(rmnt, script, .offsetHeight)
 
-! https://github.com/uBlockOrigin/uAssets/issues/34334
-firestream.to##+js(set, console.clear, trueFunc)
-firestream.to##+js(set, console.table, trueFunc)
-firestream.to##+js(set, console.log, trueFunc)
-
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240244#issuecomment-5531985521
 investidor10.com.br##+js(trusted-set-local-storage-item, guest_user_banner_aon_closed, $now$)
 
@@ -8022,10 +8035,13 @@ flixdrop.cyou##+js(rmnt, script, location.pathname, includes, hv=)
 alensat.com##+js(aeld, contextmenu, preventDefault)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34897
-firestream.site##+js(set, console.clear, trueFunc)
-firestream.site##+js(set, console.log, trueFunc)
-firestream.site##+js(set, console.table, trueFunc)
+! https://github.com/uBlockOrigin/uAssets/issues/34334
+firestream.to,firestream.site##+js(set, console.clear, trueFunc)
+firestream.to,firestream.site##+js(set, console.log, trueFunc)
+firestream.to,firestream.site##+js(set, console.table, trueFunc)
 firestream.site##+js(aeld, keydown, ||_0x)
+||frstream.life/assets/js/*.min.js|$script,1p
+frstream.life##+js(aeld, contextmenu)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35067
 ||thehindu.com/assets/deferred.min.js
@@ -8056,3 +8072,20 @@ liddread.com##*:style(-webkit-touch-callout: default !important; -webkit-user-se
 ! https://github.com/uBlockOrigin/uAssets/issues/35515
 way2movies.vip##+js(aeld, /contextmenu|keydown/, preventDefault)
 way2movies.vip##+js(nostif, 'ie,250')
+
+! https://github.com/uBlockOrigin/uAssets/issues/35620
+webtoons.com###_dimForPopup
+webtoons.com##.ly_wrap
+webtoons.com##body:style(overflow:auto !important)
+
+! https://github.com/uBlockOrigin/uAssets/issues/33284#issuecomment-7279381602
+hd.kinopoisk.ru,www.kinopoisk.ru##+js(trusted-set-cookie, disable_server_sso_redirect, 1, 1year)
+
+! https://github.com/uBlockOrigin/uAssets/commit/c7c9e0f9567ed93a465247935c3f1f7a68ce111f#commitcomment-212270368
+fastpic.org,~new.fastpic.org##+js(trusted-set-cookie, refresh, yes, 3600, , reload, 1)
+
+! https://github.com/uBlockOrigin/uAssets/issues/35890
+headphones.com##html > div:empty:style(display: block !important;)
+
+! https://github.com/uBlockOrigin/uAssets/issues/35925
+vyos.io##+js(trusted-set-local-storage-item, ad-warning-close-icon, pressed)

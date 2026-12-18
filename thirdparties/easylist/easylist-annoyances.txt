@@ -78,6 +78,7 @@
 /no-right-click-images.js
 /no-right-click.js
 /norightclick.js
+/plugins/right-click-disable-orignal/*
 /plugins/rightclick/*
 /t42-content-protector/js/protector.min.js
 ! Anti-Snow effects
@@ -1465,11 +1466,12 @@ dashboard.razorpay.com#@##credential_picker_container
 ! *** easylist:fanboy-addon/fanboy_annoyance_specific_block.txt ***
 ||answers.sg^$domain=mustsharenews.com
 ||api.qwant.com/*/homepage/trends?
-||browserling.com/js/sale.js
+||browserling.com/js/sale2.js
 ||catbox.moe/*/pic.js
 ||civilbeat.org/wp-content/themes/becivil/widgets/slp-widgets/donate.html
 ||cm.usatoday.com^
 ||cp.thetab.com^
+||dealabs.com/tendance?
 ||designtaxi.com/css/remodal.css
 ||embed.typeform.com^$domain=theregister.com
 ||equalexchange.coop/apps/theme-core/p/api/check-ip
@@ -1859,6 +1861,7 @@ auroraoss.com###ads-notice
 tech.hindustantimes.com###affiliate-pl-story-banner
 forward.com###after-post-content-widget-wrapper
 knowablemagazine.org###alerts
+emoji.gg###android
 gardinerbryant.com,therage.co###announcement-bar-root
 thurrott.com###announcment-banner
 democracynow.org###appeal
@@ -2708,6 +2711,7 @@ watchers.news##.wp-block-kadence-infobox
 ms.now##.wp-block-msnbc-announcement
 propublica.org##.wp-block-propublica-callout
 propublica.org##.wp-block-propublica-donate-cta
+ms.now##.wp-block-rkv-event-promo
 san.com##.wp-block-san-news-popup
 techcrunch.com##.wp-block-techcrunch-inline-cta
 wpr.org##.wp-block-wpr-promotion
@@ -2763,6 +2767,7 @@ tech-camp.in##a[data-gtm-tcb="TCB_CLICK_scrollbanner_default_exp_income"]
 tech-camp.in##a[data-gtm-tcb^="TCB_CLICK_buntyubanner_"]
 runguides.com##app-list-your-run
 apkmody.mobi##body-fixed-footer
+ms.now##digioh-campaign
 nerdwallet.com##div._3VJt4n > div > ._3eCw6n._2247K8
 amazon.com##div[class^="DesktopFlexBannerLayout-module__playerContainer_"]
 semafor.com##div[class^="styles_floatingBanner_"]
@@ -2994,6 +2999,7 @@ www.google.*,www.google.com##div.nD2EKb.VEELad
 www.google.*,www.google.com##div[jscontroller="MaoVMd"][jsdata*="nTLyye;"]
 ! Feedback Buttons
 heathrow.com###_im_feedbackTab__109
+www.youtube.com###dismissible:has(> div > div > h2[aria-label="Recommendations not quite right?"])
 thenationalnews.com###feedback-btn
 startpage.com,startpagel6srwcjlue4zgq3zevrujfaow726kjytqbbjyrswwmjzcqd.onion###feedback-button-container
 tech4gamers.com###feedback-container
@@ -3052,7 +3058,7 @@ annualreviews.org###article-back-to-top
 britishland.com###auto-top-link
 shameless.com###b2t
 news.tvbs.com.tw,whtop.com###back
-accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
+accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,news.med.miami.edu,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
 stoneberry.com###backTo
 bigislandnow.com,cen.acs.org,emaya.es,med.stanford.edu,mmoga.co.uk,mmoga.com,mmoga.de,mmoga.es,mmoga.fr,mmoga.se,toplegal.it,tsc.ca,vov.vn###backToTop
 cdw.com###backToTopWrapper
@@ -3698,6 +3704,7 @@ americanaffairsjournal.org##.paywall-notification-bar-wrapper
 t-nation.com##.toggle_lb_scrolling_mobile
 t-nation.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 ! Disabling copy/paste
+denysa.ro,sexlab.ro##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
 banistmo.com##+js(ra, oncontextmenu|onselectstart|ondragstart|oncopy|oncut|onpaste|onbeforecopy)
 ! https://github.com/uBlockOrigin/uAssets/issues/20636
 fantasyfootballhub.co.uk##+js(set-session-storage-item, modalViewed, true)
@@ -4180,6 +4187,7 @@ keibana.com##.home__movie__banner-inner
 reasnows1.jp##.hoverner
 raysee.jp##.hs-modal:has(a[href^="https://lp.raysee.jp/enquete"])
 mastory.jp##.l-fixed
+souzoku.asahi.com##.list-exit-modal
 yutorize.2-d.jp##.main-yakiniku-area
 media.moneyforward.com##.mp-popin-analytics
 media.moneyforward.com##.mp-recommends
