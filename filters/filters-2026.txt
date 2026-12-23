@@ -703,14 +703,15 @@ y8.com###request-play-game-ad:remove()
 @@||simpmusic.org^$ghide
 simpmusic.org##.ezoic-ad-slot
 simpmusic.org##[aria-label="Sponsored offers"]
+simpmusic.org##+js(nowoif, _blank)
+simpmusic.org##div[tabindex="-1"]:not([class], [id]):has(> .flex > section > header > div > span:has-text(/adblock|ad block/i) )
+simpmusic.org##html:style(overflow: auto !important;)
+||simpmusic.org/_next/static/chunks/$script,1p,replace=/\!1\=\=\=navigator\.onLine/true/g
+||simpmusic.org/api/adblock-rules
 ! simpmusic.org##+js(no-fetch-if, mode:no-cors, length:10, {"type": "opaque"})
 ! simpmusic.org##+js(trusted-replace-argument, Object.getOwnPropertyDescriptor, 1, json:"none", condition, onerror)
 simpmusic.org##+js(no-xhr-if, googlesyndication)
 ! simpmusic.org##+js(set, HTMLImageElement.prototype.onerror, undefined)
-simpmusic.org##+js(nowoif, _blank)
-!#if env_chromium
-@@*$xhr,method=head,domain=simpmusic.org
-!#endif
 
 ! https://www.reddit.com/r/uBlockOrigin/comments/1rphb84/adblock_detection_on_httpsmyaewcom/
 myaew.com##+js(no-fetch-if, imasdk)
@@ -1551,6 +1552,7 @@ ilforumdeibrutti.is##+js(rmnt, script, /adblock|simgad|publishertag|ad-banner|ge
 ||ilforumdeibrutti.is/js/site-core.js
 ilforumdeibrutti.is##style:has-text(html.sc-ok):remove()
 ilforumdeibrutti.is###sc-loading
+||ilforumdeibrutti.is/js/fdb-ui.js
 
 ! https://github.com/uBlockOrigin/uAssets/issues/33555
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=i24news.tv
@@ -2216,7 +2218,7 @@ nanamovies.co##a[target="_blank"] > img
 embed.nana2play.com##.vast-ad-overlay:remove()
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34969
-kickasssubtitles.com##+js(rmnt, script, overflow = 'hidden')
+kickasssubtitles.com##+js(trusted-replace-argument, Promise, 0, noopFunc, condition, onerror)
 kickasssubtitles.com##.js-app-external.app-external:has(#banner-placeholder)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34974
@@ -2662,8 +2664,9 @@ hesgoal.ltd,hesgoal.wiki##+js(rmnt, script, .offsetHeight)
 ||vjopuvukfukqub.com^
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35764
+! https://github.com/uBlockOrigin/uAssets/issues/35068#issuecomment-7801374646
 comix.li,comix.ws,comix.st##.home-banner
-comix.li,comix.ws,comix.st##+js(nowoif)
+comix.li,comix.ws,comix.st##+js(nowoif, !comix.)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35767
 voembed.net##+js(rmnt, script, .visibility = 'hidden')
@@ -2684,7 +2687,7 @@ javeve.tv##.text-center.pb-e-lg-40.pb-3
 texviewer.herokuapp.com##+js(nostif, /try{[a-z]\(\)}catch\([a-z]\){}/)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35837
-zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##+js(rpnt, script, /\bwindow.dataLayer =/, "{let c=()=>self.KalturaPlayer?.setup&&self.invokeVideoPlayer?.call?self.invokeVideoPlayer(self.adTagUrlValue||''):setTimeout(c,150);setTimeout(c,150)}window.dataLayer =")
+zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##+js(zee-media-video)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35865
 yomi.to##[data-shb="1"]
@@ -2728,3 +2731,44 @@ lewdsteam.com##[href^="https://join.hentaisex3d.com"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250070
 aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js, join:;;length:8000-10000;;google)
 aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35933
+fareeqx.com##+js(nostif, jso$)
+
+! https://github.com/uBlockOrigin/uAssets/issues/35934
+freecode.sh##+js(no-fetch-if, method:HEAD)
+freecode.sh##.placement-card
+
+! https://github.com/uBlockOrigin/uAssets/issues/35944
+||rizlcumc.de^
+
+! https://github.com/uBlockOrigin/uAssets/issues/35820
+||myandroid.org/newjs/afi.js
+
+! https://github.com/AdguardTeam/AdguardFilters/issues/250311
+||onlymilfporn.com/static/js/breakingbad.js
+onlymilfporn.com#@#.ad-link:not(.adsbox)
+
+! https://github.com/uBlockOrigin/uAssets/issues/30975
+||csst.at/assets/local/v*/banners/
+
+! https://github.com/uBlockOrigin/uAssets/issues/35977
+meinvz.eu##+js(set, adblock_detector, false)
+meinvz.eu##+js(nostif, .offsetHeight)
+meinvz.eu##+js(rmnt, script, adblock-detector)
+
+! https://github.com/AdguardTeam/AdguardFilters/issues/250310
+lustfocus.net###clickfakeplayer[href]:remove-attr(href)
+
+! fflivegame.com breakage
+fflivegame.com##+js(aeld, click, showAdWithLogic)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35988
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(set, Object.prototype.allow_adblock, true)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(set, Object.prototype.settings, emptyObj)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune-fetch-response, data.settings)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune, stream.ads)
+||latgw.fun^
+
+! https://github.com/uBlockOrigin/uAssets/issues/14703
+||multiplayer.it/static/js/adblock_check.$script,1p

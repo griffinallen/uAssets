@@ -2097,10 +2097,6 @@ jagledam.*##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
 vidara.*,gasobni.com,vidmoly.*,bysezejataos.com,n1mwq.org,firestream.*##+js(aeld, contextmenu)
 vidara.*,gasobni.com,vidmoly.*,bysezejataos.com,n1mwq.org,firestream.*##+js(aopr, HTMLElement.prototype.oncontextmenu)
 
-! https://github.com/uBlockOrigin/uAssets/pull/35023
-! https://github.com/uBlockOrigin/uAssets/pull/35057
-b98.tv,supercartoons.net,funniermoments.net,toontales.net,megacartoons.net##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
-
 ! https://github.com/uBlockOrigin/uAssets/pull/35066
 fileditchvids.st##+js(aeld, contextmenu)
 
@@ -8075,7 +8071,7 @@ way2movies.vip##+js(nostif, 'ie,250')
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35620
 webtoons.com###_dimForPopup
-webtoons.com##.ly_wrap
+webtoons.com##.ly_wrap:has(.ly_adult)
 webtoons.com##body:style(overflow:auto !important)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/33284#issuecomment-7279381602

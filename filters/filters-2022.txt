@@ -1533,6 +1533,7 @@ hentaiworld.tv##.card-container:not([href^="https://hentaiworld.tv"])
 erofound.com##+js(nosiif, ads)
 erofound.com##+js(aopr, document.body.insertAdjacentHTML)
 embed-player.space,erofound.com##+js(nowoif)
+erome.com##+js(rmnt, script, adConfig)
 erome.com##+js(acs, $, exo)
 erome.com##+js(aopr, tic)
 erome.com##+js(aopw, tiPopAction)
@@ -2378,6 +2379,7 @@ kpopjams.com##+js(acs, dataLayer, detectAdBlock)
 emailnator.com##+js(nostif, adsbygoogle)
 emailnator.com##.position-relative tr:has(a[href="https://tools-ai.online"])
 emailnator.com##ins.adsbygoogle
+emailnator.com##a[rel~="sponsored"]
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/127824
 bluedollar.net##+js(acs, jQuery, adblock)
@@ -2564,9 +2566,6 @@ sexgayplus.com##.float-ck
 
 ! https://github.com/abp-filters/abp-filters-anti-cv/pull/1169
 hortonanderfarom.blogspot.com##+js(nostif, pop)
-
-! https://github.com/uBlockOrigin/uAssets/issues/14703
-multiplayer.it##+js(aeld, , adb)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/14809
 apkhex.com##+js(nostif, show)

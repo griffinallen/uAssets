@@ -2420,6 +2420,7 @@ aseannow.com##.cl-dialog
 aspicyperspective.com,dailyveganmeal.com,downshiftology.com,feastingathome.com,foodiecrush.com,healthyrecipesblogs.com,neighborfoodblog.com,ohsheglows.com,ohsweetbasil.com,onceuponachef.com,prowrestlingstories.com,rakskitchen.net,sundaysuppermovement.com,thecountrycook.net,wideopencountry.com,wyseguide.com##.cls-inserted
 spectator.com.au##.cm-form-container
 medpagetoday.com##.cme-join
+cryptonomist.ch##.cn-news
 coasttocoastam.com##.coast-zone
 reclaimthenet.org##.code-block
 7wdata.be##.code-block-2
@@ -2480,6 +2481,7 @@ gamechangersmovie.com##.cta--inner
 themarkup.org##.cta--subscribe
 bigissue.com##.cta--subscription
 casino.org##.cta-banner
+highalert.org.nz##.cta-block
 evtech.news##.cta-box
 bigbearrealestateagent.com,nzherald.co.nz##.cta-container
 digitimes.com##.cta-link
@@ -2626,7 +2628,7 @@ anthropocenemagazine.org,diycarserviceparts.co.uk,factkeepers.com,nutritioncare.
 realestatemagazine.ca##.et_newsletter_area
 sammyguru.com##.et_pb_row_0_tb_footer
 cocktailsaway.com##.et_pb_widget
-androidcentral.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
+advnture.com,androidcentral.com,coachweb.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
 captainaltcoin.com##.exit-intent-acm
 bookmundi.com##.exit-modal
 publicdomainreview.org##.exit-modal__shade
@@ -3199,7 +3201,7 @@ gothamist.com##.newsletter-home
 mcknights.com,mcknightshomecare.com##.newsletter-html-asset
 ibtimes.co.uk,ibtimes.com,latintimes.com,musictimes.com##.newsletter-in-article
 almanac.com##.newsletter-incontent
-carbonbrief.org,pbs.org##.newsletter-inline
+carbonbrief.org,carsauce.com,pbs.org##.newsletter-inline
 forbes.com##.newsletter-inline-flex
 pressgazette.co.uk##.newsletter-inner-container
 vogue.com.au##.newsletter-light-registration
@@ -3232,7 +3234,7 @@ bitcoinist.com,darkreading.com,everydayhealth.com,gamedeveloper.com,historyextra
 audacy.com##.newsletter-sign-up--station
 paycom.com##.newsletter-sign-up-col
 capitaltransport.com##.newsletter-sign-up-wrapper
-dailymail.co.uk,dailymail.com##.newsletter-sign-up_2K2O1Qev
+dailymail.com##.newsletter-sign-up_f8VahQzx
 news24.com##.newsletter-signup--group
 foreignpolicy.com##.newsletter-signup-and-ads
 tweaktown.com##.newsletter-signup-bottom
@@ -3463,6 +3465,7 @@ slate.com##.prudie-google-form
 cricket365.com,football365.com,golf365.com,loverugbyleague.com,planetf1.com,planetfootball.com,planetrugby.com,teamtalk.com,tennis365.com##.ps-email-subscription
 pridesource.com##.psnl
 techrepublic.com##.pt-\[20px\]
+totei.com##.pt-\[var\(--newsletter-feather\)\]
 campblessing.org,canaleenergia.com,celebrityaccess.com,eastasiaforum.org,esplanade.hr,flowmountainbike.com,mag.toyota.co.uk##.pum-overlay
 ess-news.com,pv-magazine.com##.pvmagazine-newsletter-block
 sprintmedical.in##.py-8.bg-gradient
@@ -3939,6 +3942,7 @@ theshoecompany.ca##.vip-enrollment-banner
 wateronline.com##.vm-hello-bar
 wateronline.com##.vm-newsletter-signup-bait
 wateronline.com##.vm-newsletterbribe
+voiceoverherald.com##.voh-sub
 biblegateway.com##.votd-subscribe-form
 vectorwire.ai##.vw-article-subscribe
 vectorwire.ai##.vw-footer-sub
@@ -4084,6 +4088,7 @@ minds.com##M-MODAL
 click2houston.com,clickondetroit.com,clickorlando.com,ksat.com,news4jax.com,wsls.com##[aria-label*="newsletter"]
 mashable.com##[aria-label="Newsletter Sign-Up"]
 usatoday.com##[aria-label="Newsletter signup form"]
+blog.github.com##[aria-label="Subscribe to our developer newsletter"]
 piratewires.com##[aria-label="Subscribe"]
 rnz.co.nz##[aria-labelledby="election-newsletter-promo-heading-_r_3_"]
 github.com##[aria-labelledby="subscribe-to-newsletter"]
