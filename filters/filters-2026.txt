@@ -2772,3 +2772,6 @@ vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune, stream.ad
 
 ! https://github.com/uBlockOrigin/uAssets/issues/14703
 ||multiplayer.it/static/js/adblock_check.$script,1p
+
+! netmirror detection
+netmirror.fast##+js(set, llvpnLoaded, true)
