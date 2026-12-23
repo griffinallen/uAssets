@@ -2218,7 +2218,7 @@ nanamovies.co##a[target="_blank"] > img
 embed.nana2play.com##.vast-ad-overlay:remove()
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34969
-kickasssubtitles.com##+js(rmnt, script, overflow = 'hidden')
+kickasssubtitles.com##+js(trusted-replace-argument, Promise, 0, noopFunc, condition, onerror)
 kickasssubtitles.com##.js-app-external.app-external:has(#banner-placeholder)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34974
@@ -2687,7 +2687,10 @@ javeve.tv##.text-center.pb-e-lg-40.pb-3
 texviewer.herokuapp.com##+js(nostif, /try{[a-z]\(\)}catch\([a-z]\){}/)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35837
-zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##+js(rpnt, script, /\bwindow.dataLayer =/, "{let c=()=>self.KalturaPlayer?.setup&&self.invokeVideoPlayer?.call?self.invokeVideoPlayer(self.adTagUrlValue||''):setTimeout(c,150);setTimeout(c,150)}window.dataLayer =")
+zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##+js(zee-media-video)
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class$="ads_box_300_250"]
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class*="_topBanner"]
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class$="_adsRow"]
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35865
 yomi.to##[data-shb="1"]
@@ -2759,3 +2762,16 @@ meinvz.eu##+js(rmnt, script, adblock-detector)
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250310
 lustfocus.net###clickfakeplayer[href]:remove-attr(href)
+
+! fflivegame.com breakage
+fflivegame.com##+js(aeld, click, showAdWithLogic)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35988
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(set, Object.prototype.allow_adblock, true)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(set, Object.prototype.settings, emptyObj)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune-fetch-response, data.settings)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune, stream.ads)
+||latgw.fun^
+
+! https://github.com/uBlockOrigin/uAssets/issues/14703
+||multiplayer.it/static/js/adblock_check.$script,1p
